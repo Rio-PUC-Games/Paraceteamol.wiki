@@ -1,0 +1,1 @@
+Desenvolvimento de jogos envolve várias áreas de atuação
